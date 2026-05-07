@@ -71,7 +71,6 @@ Relationships:
 - Management can approve or reject a Claim (association with Approval).
 
 # Project Plan
-![Project Plan](https://github.com/user-attachments/assets/3ec67fad-61db-4538-9dd1-9ce723427a1e)
 
 ## Phase 1: Planning (1 week)
 ### Task 1: Requirements Gathering (3 days)
