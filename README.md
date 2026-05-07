@@ -25,30 +25,27 @@
    - Placeholder Text: The placeholder text within the input fields provides helpful hints to the user, reducing the need for additional instructions.
 
      
-   
-![Login Page](https://github.com/user-attachments/assets/f56d85f9-2f1a-4054-b747-4a281cc4fa76)
-![Register Page](https://github.com/user-attachments/assets/bed72473-4abb-4ebd-b582-3c2d2f7c9f4b)
+
 5. Footer
    
    - **Don't have an account? Sign up/  Have an account? Login here**.
 
       link: This link provides a clear path for new users to create an account/ login to their existing account, encouraging them to continue with the registration process/ login to see their claim status.
-![Home Page](https://github.com/user-attachments/assets/86149671-e7a3-40b5-bdae-542e994b82da)
-![Claims Submission Page (Lecturers)](https://github.com/user-attachments/assets/4465a943-9877-423e-a2e8-4b5d2445d9f9)
+
 6. Content
    - Personalized Greeting: "Welcome John" adds a personal touch and gives the user a sense of value and acknowledgement.
    - Clear Explanation: The text below the greeting provides a clear explanation of the page's purpose, helping the user understand the context.
    - Call to Action: The **Claims** button acts as a clear call to action, guiding the user to the next step in the process.
    - Prominent Button: The **Submit Claim** button is prominently placed at the bottom of the form, making it easy for the user to find and activate.
-![Claims Status Page](https://github.com/user-attachments/assets/b4d4fafc-e333-423f-921d-a3707c768bbf)
+
 
 7. Feedback
    - Clear Status Message: The "Your claim is approved" message provides immediate feedback to the user, confirming the successful submission of the claim.
-![management claim](https://github.com/user-attachments/assets/3f7e5a45-dbab-489a-86e2-ee4f069e6c62)
+
 
 8. Noticable Buttons
    - The "Accept Claim" and "Reject Claim" buttons are prominently placed below the form, making it easy for the user to find and activate.
-![Claim History](https://github.com/user-attachments/assets/c35d2913-7f73-4281-a43f-ae38bc5996cb)
+
 9. Form Design (Claim History)
     - Date Picker: The date picker format (DD/MM/YYYY) is commonly used in many regions, making it familiar to users.
     - Call to Action: The **Add New Claim** button is prominently placed below the form, making it easy for the user to find and activate
