@@ -1,14 +1,12 @@
-# PROG6212 POE - Contract Monthly Claim System (CMCS)
+# Contract Monthly Claim System (CMCS)
 # Table Of Contents
- [Video](#video)
  
  [Documentation](#documentation)
  
  [Project Plan](#project-plan)
  
  [GUI Link](#gui-link)
-# Video 🎥
-[ST10201316 - PROG6212 POE](https://www.youtube.com/watch?v=HNp_0tszpUk)
+
 # Documentation
 ## Documentation on the GUI
 ### Design choices on the GUI
