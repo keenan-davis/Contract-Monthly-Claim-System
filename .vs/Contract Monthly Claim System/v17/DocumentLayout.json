@@ -1,0 +1,571 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\lecturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\lecturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\adminrightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\adminrightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\adminrights\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\adminrights\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\coordinator\\coordinatordashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\coordinator\\coordinatordashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\lecturer\\lecturerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\lecturer\\lecturerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\manager\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\manager\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\coordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\coordinatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\tblmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\tblmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\tblhr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\tblhr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\adminrights\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\adminrights\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\adminrights\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\adminrights\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\tbllecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\tbllecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\tbluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\tbluser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\claims.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\claim\\verifyclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\claim\\verifyclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\claim\\trackclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\claim\\trackclaim.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\views\\claim\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\views\\claim\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\models\\tblcoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\models\\tblcoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0F396E7-7F93-47D1-9937-0C555BF895A6}|ST10201316_PROG6212_Part2Tests\\ST10201316_PROG6212_Part2Tests.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2tests\\controllers\\claimcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0F396E7-7F93-47D1-9937-0C555BF895A6}|ST10201316_PROG6212_Part2Tests\\ST10201316_PROG6212_Part2Tests.csproj|solutionrelative:st10201316_prog6212_part2tests\\controllers\\claimcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|c:\\users\\lab_services_student\\documents\\github\\vcnmb-prog6212-2024-poe-keenan-davis\\st10201316_prog6212_part2\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21360F7B-F61F-47F5-8275-C9A3ED5A9855}|ST10201316_PROG6212_Part2\\ST10201316_PROG6212_Part2.csproj|solutionrelative:st10201316_prog6212_part2\\encryptionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\Index.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Claim\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\Index.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Claim\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-13T12:58:32.761Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TrackClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\TrackClaim.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Claim\\TrackClaim.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\TrackClaim.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Claim\\TrackClaim.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-13T13:01:06.106Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VerifyClaim.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\VerifyClaim.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Claim\\VerifyClaim.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Claim\\VerifyClaim.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Claim\\VerifyClaim.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-13T13:00:12.931Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T15:03:10.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminRightsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AdminRightsController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\AdminRightsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AdminRightsController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\AdminRightsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T15:01:34.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TblHR.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblHR.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\TblHR.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblHR.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\TblHR.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T14:11:49.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T14:01:52.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoordinatorController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\CoordinatorController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\CoordinatorController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\CoordinatorController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\CoordinatorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T14:01:29.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManagerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Manager\\ManagerDashboard.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Manager\\ManagerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Manager\\ManagerDashboard.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Manager\\ManagerDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T13:33:37.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoordinatorDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Coordinator\\CoordinatorDashboard.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Coordinator\\CoordinatorDashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Coordinator\\CoordinatorDashboard.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Coordinator\\CoordinatorDashboard.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T13:33:22.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TblManager.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblManager.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\TblManager.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblManager.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\TblManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T13:22:54.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TblCoordinator.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblCoordinator.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\TblCoordinator.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblCoordinator.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\TblCoordinator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T13:22:43.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Program.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Program.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T12:50:18.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Delete.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:45:15.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Create.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Create.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:36:49.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Index.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\AdminRights\\Index.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\AdminRights\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:33:32.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Admin\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Admin\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:31:00.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LecturerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Lecturer\\LecturerDashboard.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Lecturer\\LecturerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Lecturer\\LecturerDashboard.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Lecturer\\LecturerDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:16:18.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LecturerController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\LecturerController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\LecturerController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\LecturerController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\LecturerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T12:08:11.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T12:04:30.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T12:02:58.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T11:56:28.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T11:56:10.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Services\\ApiService.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Services\\ApiService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:50:11.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:45:12.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TblLecturer.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblLecturer.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\TblLecturer.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblLecturer.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\TblLecturer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:40:32.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TblUser.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblUser.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\TblUser.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\TblUser.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\TblUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:40:11.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:39:12.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-18T17:21:11.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-16T19:10:05.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClaimControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2Tests\\Controllers\\ClaimControllerTests.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2Tests\\Controllers\\ClaimControllerTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2Tests\\Controllers\\ClaimControllerTests.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2Tests\\Controllers\\ClaimControllerTests.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAcwGcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T13:34:49.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EncryptionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\EncryptionHelper.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\EncryptionHelper.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\EncryptionHelper.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\EncryptionHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T12:16:47.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ClaimController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\ClaimController.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Controllers\\ClaimController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Controllers\\ClaimController.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Controllers\\ClaimController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswIYAAAAgAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T12:50:28.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Claims.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\Claims.cs",
+              "RelativeDocumentMoniker": "ST10201316_PROG6212_Part2\\Models\\Claims.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Documents\\GitHub\\vcnmb-prog6212-2024-poe-keenan-davis\\ST10201316_PROG6212_Part2\\Models\\Claims.cs",
+              "RelativeToolTip": "ST10201316_PROG6212_Part2\\Models\\Claims.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-13T12:49:44.757Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

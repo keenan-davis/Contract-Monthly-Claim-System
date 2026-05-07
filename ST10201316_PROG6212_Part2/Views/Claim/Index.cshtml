@@ -1,0 +1,48 @@
+﻿@model ST10201316_PROG6212_Part2.Models.Claims
+
+<div class="container mt-5">
+    <h2 class="text-center">Submit New Claim</h2>
+    @using (Html.BeginForm("Submit", "Claim", FormMethod.Post, new { enctype = "multipart/form-data" }))
+    {
+        @*Accroding to Microsoft(n.d.) it generates a hidden form field (anti-forgery token) that is validated when the form is submitted.*@
+        @Html.AntiForgeryToken()
+        @* According to Mircrosoft(n.d.) it returns an HTML input element for each property in the object that is represented by the expression, using the specified template, HTML field name, and additional view data. *@
+        @*According to Microsoft(n.d.) it returns an HTML label element and the property name of the property that is represented by the specified expression.*@
+        <div class="form-group">
+            @Html.LabelFor(model => model.HoursWorked, new { @class = "font-weight-bold" })
+            @Html.EditorFor(model => model.HoursWorked, new { htmlAttributes = new { @class = "form-control" } })
+           
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.HourlyRate, new { @class = "font-weight-bold" })
+            @Html.EditorFor(model => model.HourlyRate, new { htmlAttributes = new { @class = "form-control" } })
+           
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(model => model.AdditionalNotes, new { @class = "font-weight-bold" })
+            @Html.TextAreaFor(model => model.AdditionalNotes, new { @class = "form-control" })
+        </div>
+
+        <div class="form-group">
+            @Html.Label("supportingDocument", "Supporting Document", new { @class = "font-weight-bold" })
+            <div class="custom-file">
+                <input type="file" id="supportingDocument" name="supportingDocument" class="custom-file-input">
+                <label class="custom-file-label" for="supportingDocument">Choose file</label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit Claim</button>
+    }
+
+    @if (ViewData["FileMessage"] != null)
+    {
+        <div class="alert alert-success mt-3">
+            @ViewData["FileMessage"]
+        </div>
+    }
+</div>
+@*Microsoft Learn. n.d. EditorExtensions.EditorFor Method. (Framework NET 8.0 Long Term Support). [Source code]. https://learn.microsoft.com/en-us/dotnet/api/system.web.mvc.html.editorextensions.editorfor?view=aspnet-mvc-5.2 (Accessed 15 October 2024). *@@* Learn. n.d. .ValidationMessageFor Method. (Framework NET 8.0 Long Term Support). [Source code]. https://learn.microsoft.com/en-us/dotnet/api/system.web.mvc.html.validationextensions.validationmessagefor?view=aspnet-mvc-5.2 (Accessed 15 October 2024). *@
+@*Microsoft Learn. n.d. HtmlHelper.AntiForgeryToken Method. (Framework NET 8.0 Long Term Support). [Source code]. https://learn.microsoft.com/en-us/dotnet/api/system.web.mvc.htmlhelper.antiforgerytoken?view=aspnet-mvc-5.2 (Accessed 15 October 2024). *@
+@*Microsoft Learn. n.d. LabelExtensions.LabelFor Method. (Framework NET 8.0 Long Term Support). [Source code]. https://learn.microsoft.com/en-us/dotnet/api/system.web.mvc.html.labelextensions.labelfor?view=aspnet-mvc-5.2 (Accessed 15 October 2024). *@

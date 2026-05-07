@@ -1,0 +1,95 @@
+﻿﻿@{
+    Layout = null; // Set to null if this is the layout file itself
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - YourAppName</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/site.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: cornflowerblue;
+        }
+
+        .footer {
+            background-color: darkblue;
+            color: white;
+        }
+
+        .navbar-dark {
+            background-color: darkblue; 
+        }
+
+            .navbar-dark .navbar-nav .nav-link {
+                color: white; 
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+           
+            <a class="navbar-brand" href="@Url.Action("Index", "Home")">CCMS</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="@Url.Action("Index", "Home")">Home</a>
+                    </li>
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Logout", "Account")">Logout</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Login", "Account")">Login</a>
+                        </li>
+                    }
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("AdminDashboard", "Admin")">Admin Dashboard</a>
+                        </li>
+                    }
+                    else @if (User.IsInRole("Lecturer"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("LecturerDashboard", "Lecturer")">Lecturer Dashboard</a>
+                        </li>
+                    }
+                    else @if (User.IsInRole("Coordinator"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("CoordinatorDashboard", "Coordinator")">Coordinator Dashboard</a>
+                        </li>
+                    }
+                    else @if (User.IsInRole("Manager"))
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("ManagerDashboard", "Manager")">Manager Dashboard</a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="container mt-4">
+        @RenderBody() <!-- Essential for rendering views -->
+    </main>
+
+    
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

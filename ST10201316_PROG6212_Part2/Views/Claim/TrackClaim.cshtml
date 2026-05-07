@@ -1,0 +1,27 @@
+﻿@model ST10201316_PROG6212_Part2.Models.Claims
+
+@{
+    ViewData["TrackClaim"] = "Track Claim";
+}
+
+<!-- Custom CSS -->
+<style>
+    .card {
+        background-color: cornflowerblue;
+    }
+</style>
+
+<div class="container mt-5">
+    <h2 class="text-center">Track Claim</h2>
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Claim Details</h4>
+            <p><strong>Hours Worked:</strong> @Model.HoursWorked</p>
+            <p><strong>Hourly Rate:</strong> @Model.HourlyRate.ToString("C")</p>
+            <p><strong>Status:</strong> @Model.Status</p>
+            <p><strong>Submission Date:</strong> @Model.SubmissionDate.ToShortDateString()</p>
+            <p><strong>Additional Notes:</strong> @Model.AdditionalNotes</p>
+        </div>
+    </div>
+</div>
+

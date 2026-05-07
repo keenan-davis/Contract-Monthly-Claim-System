@@ -1,0 +1,79 @@
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\appsettings.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.staticwebassets.runtime.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.exe
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.deps.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.pdb
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.RazorAssemblyInfo.cache
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.RazorAssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.ST10201316_PROG6212_Part2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.build.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\bundle\ST10201316_PROG6212_Part2.styles.css
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\projectbundle\ST10201316_PROG6212_Part2.bundle.scp.css
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\refint\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.pdb
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\Contract Monthly Claim System\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ref\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\appsettings.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.staticwebassets.runtime.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.exe
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.deps.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.runtimeconfig.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.pdb
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.AssemblyInfo.cs
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.RazorAssemblyInfo.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.RazorAssemblyInfo.cs
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.sourcelink.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.ST10201316_PROG6212_Part2.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.build.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ST10201316_PROG6212_Part2.props
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\bundle\ST10201316_PROG6212_Part2.styles.css
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\scopedcss\projectbundle\ST10201316_PROG6212_Part2.bundle.scp.css
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\refint\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.pdb
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.genruntimeconfig.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ref\ST10201316_PROG6212_Part2.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\ST10201316_PROG6212_Part2.staticwebassets.endpoints.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.Mvc.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.Razor.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.Helpers.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.WebPages.Deployment.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.WebPages.Razor.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.Web.WebPages.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\Microsoft.Web.Infrastructure.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST10201316_PROG6212_Part2.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets\msbuild.ST10201316_PROG6212_Part2.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\lab_services_student\Documents\GitHub\vcnmb-prog6212-2024-poe-keenan-davis\ST10201316_PROG6212_Part2\obj\Debug\net8.0\ST102013.E2ABD7C0.Up2Date
